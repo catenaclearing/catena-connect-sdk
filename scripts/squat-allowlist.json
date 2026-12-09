@@ -47,5 +47,6 @@
   "@arena2036/portal-shared-components-furniture-x",
   "@generazioneai/audit-catalog",
   "@tc-libs/storage",
-  "opencode-agent-models"
+  "opencode-agent-models",
+  "dsh-locale-it"
 ]
