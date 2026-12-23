@@ -3,3 +3,12 @@ packages:
 # NOTE: defensive/ stubs are deliberately NOT workspace packages — they are
 # one-shot publishes handled by .github/workflows/publish-stubs.yml and must
 # never be picked up by changesets or `pnpm -r`.
+
+# pnpm settings live here: pnpm 11+ no longer reads the "pnpm" field in package.json.
+overrides:
+  esbuild: ">=0.28.1"
+
+# esbuild's install script isn't needed: it ships its binary as a platform-specific
+# optional package. Declared because pnpm 11+ fails the install on an undeclared script.
+allowBuilds:
+  esbuild: false
