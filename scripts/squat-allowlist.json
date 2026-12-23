@@ -48,5 +48,9 @@
   "@generazioneai/audit-catalog",
   "@tc-libs/storage",
   "opencode-agent-models",
-  "dsh-locale-it"
+  "dsh-locale-it",
+  "@generazioneai/e2ee-box",
+  "dsh-mnemon-locale-it",
+  "@c-demone/canvas",
+  "@sailingrotevista/anchorguard"
 ]
